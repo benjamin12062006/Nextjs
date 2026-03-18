@@ -1,0 +1,20 @@
+---
+title: "Post técnico: Microfrontends"
+description: "Conceptos y ejemplo básico para dividir una app en microfrontends." 
+date: "2024-06-18"
+tags:
+  - typescript
+---
+
+# Microfrontends
+
+> Arquitectura para equipos grandes. Separación por dominio.
+
+## Ejemplo de integración
+
+- Exponer componentes remotos
+- Cargar con `import()` dinámico
+
+```js
+const Remote = dynamic(()=> import('remote/Component'))
+```

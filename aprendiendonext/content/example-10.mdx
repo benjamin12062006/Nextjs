@@ -1,0 +1,20 @@
+---
+title: "Integrando MDX con Tailwind Typography"
+description: "Cómo aplicar las clases `prose` y personalizar tipografía en MDX."
+date: "2024-04-01"
+tags:
+  - typescript
+---
+
+# Tailwind Typography
+
+Envuelve tu contenido MDX con `article` o `div` que tenga `className="prose"`.
+
+```mdx
+<article className="prose prose-lg dark:prose-invert">
+  <h1>Mi título</h1>
+  <p>Contenido...</p>
+</article>
+```
+
+Asegúrate de incluir `./**/*.mdx` en `tailwind.config.js` para que las utilidades se generen.

@@ -1,0 +1,21 @@
+---
+title: "Usando frontmatter en MDX"
+description: "Cómo explotar metadatos (frontmatter) para generar índices y rutas dinámicas."
+date: "2023-10-02"
+tags:
+  - typescript
+---
+
+# Frontmatter
+
+Los campos `title`, `description` y `date` son útiles para listados y rutas.
+
+```js
+// Ejemplo de lectura (server-side)
+import fs from 'fs'
+import matter from 'gray-matter'
+const raw = fs.readFileSync('content/post.mdx', 'utf8')
+const { data, content } = matter(raw)
+```
+
+Puedes usar `generateStaticParams` para prerender posts.

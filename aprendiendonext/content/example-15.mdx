@@ -1,0 +1,18 @@
+---
+title: "Técnica: Lazy-loading de componentes en MDX"
+description: "Cómo cargar componentes pesados solo cuando sea necesario con dynamic import." 
+date: "2025-01-05"
+tags:
+  - javascript
+---
+
+# Lazy-loading
+
+```mdx
+import dynamic from 'next/dynamic'
+const Heavy = dynamic(()=> import('@/components/Heavy'))
+
+<Heavy />
+```
+
+Esto reduce el bundle inicial y acelera la primera carga.

@@ -1,0 +1,17 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/forms";
+
+/* Configuración del dark mode para usar clases en lugar de prefers-color-scheme */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* aplicamos la duración de transición por defecto */
+  --default-transition-duration: 300ms; 
+}
+
+
+
+
+body {
+  @apply container mx-auto max-w-4xl bg-white text-black dark:bg-slate-950 dark:text-slate-100
+}

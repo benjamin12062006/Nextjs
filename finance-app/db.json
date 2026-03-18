@@ -1,0 +1,242 @@
+{
+  "transactions": [
+    {
+      "id": 1,
+      "amount": 150.75,
+      "type": "Expense",
+      "description": "Weekly Groceries",
+      "category": "Food",
+      "created_at": "2025-09-01T10:00:00"
+    },
+    {
+      "id": 2,
+      "amount": 25,
+      "type": "Expense",
+      "description": "Coffee with colleague",
+      "category": "Food",
+      "created_at": "2025-09-01T10:00:00"
+    },
+    {
+      "id": 3,
+      "amount": 2500,
+      "type": "Income",
+      "description": "Monthly Salary",
+      "category": "Work",
+      "created_at": "2025-09-01T10:00:00"
+    },
+    {
+      "id": 4,
+      "amount": 300,
+      "type": "Investment",
+      "description": "S&P 500 ETF",
+      "category": "Finance",
+      "created_at": "2025-09-01T10:00:00"
+    },
+    {
+      "id": 5,
+      "amount": 80,
+      "type": "Expense",
+      "description": "Gas for car",
+      "category": "Transport",
+      "created_at": "2025-08-30T14:30:00"
+    },
+    {
+      "id": 6,
+      "amount": 120.5,
+      "type": "Expense",
+      "description": "New shirt",
+      "category": "Shopping",
+      "created_at": "2025-08-30T14:30:00"
+    },
+    {
+      "id": 7,
+      "amount": 75,
+      "type": "Expense",
+      "description": "Dinner",
+      "category": "Food",
+      "created_at": "2025-08-28T19:00:00"
+    },
+    {
+      "id": 8,
+      "amount": 150,
+      "type": "Saving",
+      "description": "Vacation Fund",
+      "category": "Savings",
+      "created_at": "2025-08-28T19:00:00"
+    },
+    {
+      "id": 9,
+      "amount": 45,
+      "type": "Expense",
+      "description": "Movie tickets",
+      "category": "Entertainment",
+      "created_at": "2025-08-28T19:00:00"
+    },
+    {
+      "id": 10,
+      "amount": 1200,
+      "type": "Income",
+      "description": "Freelance Project",
+      "category": "Work",
+      "created_at": "2025-08-25T11:00:00"
+    },
+    {
+      "id": 11,
+      "amount": 200,
+      "type": "Investment",
+      "description": "Crypto purchase",
+      "category": "Finance",
+      "created_at": "2025-08-25T11:00:00"
+    },
+    {
+      "id": 12,
+      "amount": 95,
+      "type": "Expense",
+      "description": "Internet Bill",
+      "category": "Utilities",
+      "created_at": "2025-08-25T11:00:00"
+    },
+    {
+      "id": 13,
+      "amount": 35,
+      "type": "Expense",
+      "description": "Lunch",
+      "category": "Food",
+      "created_at": "2025-08-25T11:00:00"
+    },
+    {
+      "id": 14,
+      "amount": 500,
+      "type": "Saving",
+      "description": "Emergency Fund",
+      "category": "Savings",
+      "created_at": "2025-08-22T09:15:00"
+    },
+    {
+      "id": 15,
+      "amount": 40,
+      "type": "Expense",
+      "description": "Pharmacy",
+      "category": "Health",
+      "created_at": "2025-08-22T09:15:00"
+    },
+    {
+      "id": 16,
+      "amount": 180,
+      "type": "Expense",
+      "description": "Concert",
+      "category": "Entertainment",
+      "created_at": "2025-08-20T20:00:00"
+    },
+    {
+      "id": 17,
+      "amount": 65,
+      "type": "Expense",
+      "description": "Pre-concert dinner",
+      "category": "Food",
+      "created_at": "2025-08-20T20:00:00"
+    },
+    {
+      "id": 18,
+      "amount": 25,
+      "type": "Expense",
+      "description": "Parking",
+      "category": "Transport",
+      "created_at": "2025-08-20T20:00:00"
+    },
+    {
+      "id": 19,
+      "amount": 1000,
+      "type": "Investment",
+      "description": "Apple Stocks",
+      "category": "Finance",
+      "created_at": "2025-08-18T16:00:00"
+    },
+    {
+      "id": 20,
+      "amount": 750,
+      "type": "Income",
+      "description": "Consulting",
+      "category": "Work",
+      "created_at": "2025-08-18T16:00:00"
+    },
+    {
+      "id": 21,
+      "amount": 220,
+      "type": "Expense",
+      "description": "New headphones",
+      "category": "Shopping",
+      "created_at": "2025-08-18T16:00:00"
+    },
+    {
+      "id": 22,
+      "amount": 50,
+      "type": "Expense",
+      "description": "Software subscription",
+      "category": "Utilities",
+      "created_at": "2025-08-18T16:00:00"
+    },
+    {
+      "id": 23,
+      "amount": 100,
+      "type": "Saving",
+      "description": "Car maintenance fund",
+      "category": "Savings",
+      "created_at": "2025-08-15T08:00:00"
+    },
+    {
+      "id": 24,
+      "amount": 15,
+      "type": "Expense",
+      "description": "Morning coffee & pastry",
+      "category": "Food",
+      "created_at": "2025-08-15T08:00:00"
+    },
+    {
+      "type": "Investment",
+      "category": "Food",
+      "amount": 454,
+      "description": "Para invertir en Bolsa",
+      "created_at": "2025-08-15T00:00:00Z",
+      "id": 25
+    },
+    {
+      "type": "Income",
+      "category": "Utilities",
+      "amount": 3434,
+      "description": "efe",
+      "created_at": "2025-08-15T00:00:00Z",
+      "id": 26
+    },
+    {
+      "type": "Investment",
+      "category": "Education",
+      "amount": 300,
+      "description": "Para aprender a programar ",
+      "created_at": "2025-08-15T00:00:00Z",
+      "id": 27
+    }
+  ],
+  "trends": [
+    {
+      "id": "Income",
+      "amount": 4000,
+      "prevAmount": 3000
+    },
+    {
+      "id": "Expense",
+      "amount": 4000,
+      "prevAmount": 3000
+    },
+    {
+      "id": "Saving",
+      "amount": 4000,
+      "prevAmount": 3000
+    },
+    {
+      "id": "Investment",
+      "amount": 4000,
+      "prevAmount": 3000
+    }
+  ]
+}

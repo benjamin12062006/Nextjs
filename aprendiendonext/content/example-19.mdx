@@ -1,0 +1,25 @@
+---
+title: "Workflow: CI para contenido"
+description: "Validar y compilar contenido MDX en pipeline CI."
+date: "2025-05-03"
+tags:
+  - javascript
+---
+
+# CI para contenido
+
+- Linting: markdownlint
+- Validar frontmatter
+- Generar previews estáticos
+
+```yaml
+# ejemplo workflow
+name: CI
+on: [push]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - run: npm ci && npm run build
+```

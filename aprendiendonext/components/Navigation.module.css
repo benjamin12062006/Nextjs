@@ -1,0 +1,8 @@
+.linkCustom {
+  border-bottom: 2px solid #fff;
+  padding-bottom: 2px;
+  transition: border-color 0.2s;
+}
+.linkCustom:hover {
+  border-color: #38bdf8; /* Tailwind sky-400 */
+}

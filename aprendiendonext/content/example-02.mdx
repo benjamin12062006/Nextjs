@@ -1,0 +1,31 @@
+---
+title: "Guía: Hooks avanzados en React"
+description: "Patrones y ejemplos avanzados con hooks personalizados y rendimiento."
+date: "2023-03-05"
+tags:
+  - javascript
+---
+
+# Hooks avanzados
+
+## useDebouncedValue
+
+```ts
+import { useState, useEffect } from 'react'
+export function useDebouncedValue(value, ms = 300){
+  const [v, setV] = useState(value)
+  useEffect(()=>{
+    const t = setTimeout(()=> setV(value), ms)
+    return ()=> clearTimeout(t)
+  }, [value, ms])
+  return v
+}
+```
+
+Usa este hook para mejorar rendimiento en inputs.
+
+### Recursos
+
+- throttle
+- debounce
+- memoización

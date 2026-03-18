@@ -1,0 +1,19 @@
+---
+title: "Patrón: Componentes compartidos en MDX"
+description: "Cómo compartir componentes entre posts usando `mdx-components.tsx`."
+date: "2024-01-15"
+tags:
+  - javascript
+---
+
+# Componentes compartidos
+
+Importa componentes desde `components/` y úsalos en MDX.
+
+```mdx
+import Card from '@/components/Card'
+
+<Card title="Ejemplo">Contenido del card</Card>
+```
+
+Esto permite mantener consistencia en la UI.

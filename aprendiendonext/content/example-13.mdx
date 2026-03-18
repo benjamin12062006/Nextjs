@@ -1,0 +1,21 @@
+---
+title: "SEO para posts MDX"
+description: "Cómo mejorar títulos, descripciones y metadatos en páginas generadas desde MDX."
+date: "2024-07-25"
+tags:
+  - javascript
+---
+
+# SEO básico
+
+- Usa `metadata` en `page.tsx` cuando importes MDX
+- Añade `openGraph` y `twitter` tags
+
+```mdx
+export const metadata = {
+  title: 'Mi post',
+  description: 'Resumen conciso',
+}
+```
+
+Combina frontmatter con metadata para mejor control.

@@ -1,0 +1,15 @@
+---
+title: "Seguridad: Evitar RCE con MDX remoto"
+description: "Riesgos de ejecutar MDX remoto y cómo mitigarlos."
+date: "2025-02-14"
+tags:
+  - typescript
+---
+
+# Seguridad
+
+Nunca proceses MDX de fuentes no confiables sin sandbox. MDX compila a JS y puede ejecutar código en el servidor.
+
+- Valida orígenes
+- Usa listas blancas
+- Sanitiza HTML si permites input de usuario

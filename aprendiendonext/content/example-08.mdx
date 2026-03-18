@@ -1,0 +1,21 @@
+---
+title: "Generando índices de posts (blog)"
+description: "Estrategia para leer carpeta `content/` y generar un índice de posts ordenado por fecha."
+date: "2024-02-20"
+tags:
+  - typescript
+---
+
+# Índices y paginación
+
+Usa `fs` o `globby` desde server-side para listar archivos y extraer frontmatter.
+
+- leer archivos
+- parsear frontmatter
+- ordenar por `date`
+
+```js
+// pseudocódigo
+const posts = files.map(f => parseFrontmatter(f))
+posts.sort((a,b)=> new Date(b.date)-new Date(a.date))
+```
