@@ -1,4 +1,4 @@
-# Next.js Projects
+# template-clean-architecture Projects
 
 Monorepo con dos proyectos Next.js.
 
